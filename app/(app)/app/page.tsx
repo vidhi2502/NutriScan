@@ -6,7 +6,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col gap-6 p-4">
-      <Welcome name="Reza" />
+      <Welcome name="Crew" />
       <Search />
       <Stats />
       <Suspense fallback={<ProductsListLoading />}>

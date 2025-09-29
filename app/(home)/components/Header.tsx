@@ -15,7 +15,7 @@ function Header() {
           NutriScan
         </h1>
       </Link>
-      <a
+      {/* <a
         className="flex max-w-fit items-center justify-center space-x-2 rounded-full p-2 sm:px-4 text-sm bg-text-3 text-background shadow-md transition-colors hover:bg-text"
         href="https://github.com/rezahedi/nutriscan"
         target="_blank"
@@ -23,7 +23,7 @@ function Header() {
       >
         <Github />
         <p className='hidden sm:block'>Star on GitHub</p>
-      </a>
+      </a> */}
     </header>
   )
 }
